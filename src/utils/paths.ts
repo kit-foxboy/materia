@@ -1,6 +1,6 @@
 import envPaths from "env-paths";
 
-const envPathsResult = envPaths("mytool", { suffix: "" });
+const envPathsResult = envPaths("materia", { suffix: "" });
 
 export const paths = {
     DB: envPathsResult.data,
