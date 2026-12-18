@@ -8,4 +8,4 @@ export const paths = {
     CONFIG: envPathsResult.config,
     LOG: envPathsResult.log,
     TEMP: envPathsResult.temp,
-}
+};

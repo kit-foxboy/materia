@@ -1,1 +1,1 @@
-console.log("Beginning migration");
+throw new Error("Migration not yet implemented");
