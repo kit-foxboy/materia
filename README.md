@@ -34,9 +34,13 @@ Because affording computer hardware requires selling one's organs on the black m
 
 I've chosen TypeScript and Bun for the CLI and scripts, mostly just because of familiarity and portability. Python or Rust are arguably more appropriate and I'll explore that in the future. For now, I just want to use the tools I use every day at work and get the prototype up and running... in an approximation of efficiency at least. The focus is on rapid iteration and experimentation, ensuring that the core concepts and architecture of the Materia Stack are solid before optimizing for performance or exploring alternative languages.
 
+## Tests
+
+Run `bun install --frozen-lockfile` and `bun test`. Pull requests run the same tests in GitHub Actions. The CLI tests mock Docker, so Docker Compose is not required for testing. Bun handles testing so no external dependencies are needed! :3
+
 ## AI Disclosure
 
-I'm not using AI to generate code or documentation but AI services like Ollama are included in my catalog as tools that are fully optional. If you really have to use AI, open-weight local models and tooling are at least a little more ethical than feeding data centers. This is not a moral diatribe, I have plenty of thoughts on the subject, but rather an assertion that I'm using this project to learn home labbing and using AI to code would be detrimental to that learning process. I do use AI for certain tasks like research, debugging, brainstorming, and automating repetitive tasks, but the core development and experimentation are driven by my own efforts and learning. Not that I expect a ton of traction on this, but I won't accept PRs that you don't understand or can't explain.
+I'm not using AI to generate code or documentation but AI services like Ollama are included in my catalog as tools that are fully optional. I sometimes use it for commit review but then fix shit myself. If you really have to use AI, open-weight local models and tooling are at least a little more ethical than feeding data centers so I'd recommend those over cloud-based services. This is not a moral diatribe, I have plenty of thoughts on the subject, but rather an assertion that I'm using this project to learn home labbing and using AI to code would be detrimental to that learning process. I do use AI for certain tasks like research, debugging, brainstorming, and automating repetitive tasks, but the core development and experimentation are driven by my own efforts and learning. Not that I expect a ton of traction on this, but I won't accept PRs that you don't understand or can't explain.
 
 "Developer who uses tools is a wise thinker. Developer who gives up thinking is a tool" - Codefucius
 
