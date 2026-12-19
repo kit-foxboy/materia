@@ -8,7 +8,6 @@
         "@commander-js/extra-typings": "^15.1.0",
         "commander": "^15.1.0",
         "env-paths": "^4.0.0",
-        "husky": "^9.1.7",
       },
       "devDependencies": {
         "@e18e/eslint-plugin": "^0.8.1",
@@ -20,6 +19,7 @@
         "eslint-plugin-markdown": "^5.1.0",
         "eslint-plugin-perfectionist": "^5.14.0",
         "eslint-plugin-regexp": "^3.3.3",
+        "husky": "^9.1.7",
       },
       "peerDependencies": {
         "typescript": "^5",
